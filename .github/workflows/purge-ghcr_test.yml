@@ -6,6 +6,10 @@ on:
       tag:
         description: The tag to delete
         required: true
+      dry-run:
+        description: Only list the package versions that would be deleted
+        type: boolean
+        default: false
   delete:
 
 jobs:
@@ -17,3 +21,4 @@ jobs:
         with:
           component: actions-test
           gh-token: ${{ secrets.GH_BOT_TOKEN }}
+          dry-run: ${{ inputs.dry-run }}

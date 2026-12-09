@@ -223,6 +223,12 @@ with [`docker-build-push`]. See
 [.github repository](https://github.com/exivity/.github#purge-ghcr) for example
 usage.
 
+Untagged versions are deleted as well, unless a remaining tag still refers to
+them or they were pushed less than an hour ago. The platform images and
+attestations of a multi-platform image are such untagged versions: only the
+index that refers to them carries the tag. If the manifests of the remaining
+tags can't be read from ghcr.io, no untagged version is deleted.
+
 ## Example
 
 Full example workflow:
@@ -248,6 +254,7 @@ jobs:
 | `org`      |          | Repository owner | The org who owns the package                                                                                          |
 | `name`     |          | Repository name  | The package name                                                                                                      |
 | `gh-token` |          | `github.token`   | The GitHub token with admin permissions in the organization and admin permissions to the container you want to delete |
+| `dry-run`  |          | `false`          | Only list the package versions that would be deleted                                                                  |
 
 # `push-to-central-repo`
 
