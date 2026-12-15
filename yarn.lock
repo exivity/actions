@@ -338,7 +338,6 @@ __metadata:
     "@types/minimatch": "npm:6.0.0"
     "@types/node": "npm:26.6.12"
     "@types/ramda": "npm:0.32.0"
-    "@types/semver": "npm:7.8.0"
     "@types/uuid": "npm:11.0.0"
     checkout: "github:actions/checkout#v5"
     deepmerge: "npm:^4.3.1"
@@ -355,7 +354,6 @@ __metadata:
     prettier: "npm:3.10.2"
     ramda: "npm:0.32.0"
     rcedit: "npm:4.0.1"
-    semver: "npm:7.8.6"
     typescript: "npm:7.0.2"
     yaml: "npm:^2.9.1"
     zod: "npm:4.6.7"
@@ -723,13 +721,6 @@ __metadata:
   dependencies:
     types-ramda: "npm:^0.32.0"
   checksum: 10/8752d68243fdc92ac284fea5877dca55867b01c859691651fe8526838c24148419218097a011bfd93a3743b420cd192661db3ef7a8bbbf82b8f7218a0e1cadda
-  languageName: node
-  linkType: hard
-
-"@types/semver@npm:7.8.0":
-  version: 7.8.0
-  resolution: "@types/semver@npm:7.8.0"
-  checksum: 10/bbb33a88cdbc72759cf6b2750f1a28468f4470a61a1543061f494c21a53ad53bb85976e5282d79c811579e7073db0ecb6643ee0bcbf0466e8b5b3cb57ea97de0
   languageName: node
   linkType: hard
 
@@ -2388,20 +2379,11 @@ __metadata:
   linkType: hard
 
 "semver@npm:2 || 3 || 4 || 5":
-  version: 5.7.2
-  resolution: "semver@npm:5.7.2"
+  version: 5.7.3
+  resolution: "semver@npm:5.7.3"
   bin:
     semver: bin/semver
-  checksum: 10/fca14418a174d4b4ef1fecb32c5941e3412d52a4d3d85165924ce3a47fbc7073372c26faf7484ceb4bbc2bde25880c6b97e492473dc7e9708fdfb1c6a02d546e
-  languageName: node
-  linkType: hard
-
-"semver@npm:7.8.6":
-  version: 7.8.6
-  resolution: "semver@npm:7.8.6"
-  bin:
-    semver: bin/semver.js
-  checksum: 10/76fd62a781a9c58464e4d4b1b9c99c404063d8133fff8a0753e66b1bd826bfb720d843664e7ab1268c0fb7134d04df9f3b8788eb2f1000c509648e0eeac03921
+  checksum: 10/a3df348ccd25ef3c54ca9c7915d3b9adab2cf02d333c242adcfd5817f26ee40a6dadeaddb129b5c85ae18bf0e4ab157f1d3e7fa9230b152214ba779cf371ef8e
   languageName: node
   linkType: hard
 
