@@ -330,7 +330,7 @@ __metadata:
     "@actions/exec": "npm:3.0.0"
     "@actions/github": "npm:9.1.1"
     "@actions/http-client": "npm:4.0.1"
-    "@octokit/webhooks": "npm:14.3.0"
+    "@octokit/webhooks": "npm:14.4.0"
     "@types/adm-zip": "npm:0.6.0"
     "@types/glob": "npm:9.0.0"
     "@types/js-yaml": "npm:4.0.9"
@@ -654,14 +654,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@octokit/webhooks@npm:14.3.0":
-  version: 14.3.0
-  resolution: "@octokit/webhooks@npm:14.3.0"
+"@octokit/webhooks@npm:14.4.0":
+  version: 14.4.0
+  resolution: "@octokit/webhooks@npm:14.4.0"
   dependencies:
     "@octokit/openapi-webhooks-types": "npm:12.2.0"
     "@octokit/request-error": "npm:^7.0.0"
     "@octokit/webhooks-methods": "npm:^6.0.0"
-  checksum: 10/91ebd27ac421daa860c0ce119871dd57b4e09c875de55ac70aa0981e2cc206f38bef4c784bf2ee66983fd836eebebf289c34f2cbe13f1d50286ba2e850f0ba3b
+  checksum: 10/1e5ca4370529d59cfb91890c2e704a5908ddc0b0cbdc5f17d6a6bee1c127cdb0c4c57f0751b8c773866820e9b1949407db4b5fffe2cfb1f0be0c3b8b93bd8bde
   languageName: node
   linkType: hard
 
