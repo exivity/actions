@@ -353,7 +353,7 @@ __metadata:
     npm-run-all: "npm:4.1.5"
     p-queue: "npm:10.0.0"
     prettier: "npm:3.10.3"
-    ramda: "npm:0.32.0"
+    ramda: "npm:0.33.0"
     rcedit: "npm:4.0.1"
     semver: "npm:7.8.6"
     typescript: "npm:7.1.2"
@@ -2293,10 +2293,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ramda@npm:0.32.0":
-  version: 0.32.0
-  resolution: "ramda@npm:0.32.0"
-  checksum: 10/ee03949247ce0cdbb86642c7087adb015552a91e29e21ffe63f1d3e492328144dc3028f7f804f53c028ce753e46e50d0f4ba09c24b394efb98c1e412a5dd046c
+"ramda@npm:0.33.0":
+  version: 0.33.0
+  resolution: "ramda@npm:0.33.0"
+  checksum: 10/0cc63d419d12d1c5807beae417a12f5683d67091276347659cecd00ade3c449562f40b16c3940311570b0c0302e2c5f6867ea7f20cbaf854c9400603d5f6b047
   languageName: node
   linkType: hard
 
