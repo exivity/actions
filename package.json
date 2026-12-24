@@ -50,7 +50,7 @@
     "deepmerge": "^4.3.1",
     "form-data": "4.0.7",
     "glob": "15.0.9",
-    "jira.js": "5.4.0",
+    "jira.js": "6.5.0",
     "js-yaml": "4.2.0",
     "mime": "4.1.2",
     "minimatch": "11.0.20",
