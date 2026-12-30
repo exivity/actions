@@ -349,7 +349,7 @@ __metadata:
     jira.js: "npm:5.4.0"
     js-yaml: "npm:4.2.0"
     mime: "npm:4.1.2"
-    minimatch: "npm:11.0.27"
+    minimatch: "npm:11.0.28"
     npm-run-all: "npm:4.1.5"
     p-queue: "npm:10.0.0"
     prettier: "npm:3.10.3"
@@ -2064,7 +2064,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:*, minimatch@npm:^11.0.28":
+"minimatch@npm:*, minimatch@npm:11.0.28, minimatch@npm:^11.0.28":
   version: 11.0.28
   resolution: "minimatch@npm:11.0.28"
   dependencies:
@@ -2074,7 +2074,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:11.0.27, minimatch@npm:^11.0.10":
+"minimatch@npm:^11.0.10":
   version: 11.0.27
   resolution: "minimatch@npm:11.0.27"
   dependencies:
