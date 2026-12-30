@@ -335,6 +335,7 @@ __metadata:
     "@types/glob": "npm:9.0.0"
     "@types/js-yaml": "npm:4.0.9"
     "@types/mime": "npm:4.0.0"
+    "@types/minimatch": "npm:6.0.0"
     "@types/node": "npm:26.6.12"
     "@types/ramda": "npm:0.32.0"
     "@types/semver": "npm:7.8.0"
@@ -343,11 +344,12 @@ __metadata:
     deepmerge: "npm:^4.3.1"
     esbuild: "npm:0.28.2"
     form-data: "npm:4.0.7"
-    glob: "npm:15.0.15"
+    glob: "npm:15.0.16"
     husky: "npm:9.1.7"
     jira.js: "npm:5.4.0"
     js-yaml: "npm:4.2.0"
     mime: "npm:4.1.2"
+    minimatch: "npm:11.0.27"
     npm-run-all: "npm:4.1.5"
     p-queue: "npm:10.0.0"
     prettier: "npm:3.10.3"
@@ -694,6 +696,15 @@ __metadata:
   dependencies:
     mime: "npm:*"
   checksum: 10/e19258adf39badcfa1ed1deecc081f5d4fbbbd655bb6ae23fc6f0101309c61e95feb66f6a839dfe908d4c7b82e9ef39717d2de0212eebffa5cdabdc3f5cefcc1
+  languageName: node
+  linkType: hard
+
+"@types/minimatch@npm:6.0.0":
+  version: 6.0.0
+  resolution: "@types/minimatch@npm:6.0.0"
+  dependencies:
+    minimatch: "npm:*"
+  checksum: 10/690ce1580571b9d450c552457c689d3ce7531934305767c64dce826c3da64672a08642aac0b477844c130c53bb05cee60c702b50a6a4a036943a2de578ee7c34
   languageName: node
   linkType: hard
 
@@ -1570,13 +1581,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:15.0.15":
-  version: 15.0.15
-  resolution: "glob@npm:15.0.15"
+"glob@npm:15.0.16":
+  version: 15.0.16
+  resolution: "glob@npm:15.0.16"
   dependencies:
-    minimatch: "npm:^11.0.27"
+    minimatch: "npm:^11.0.28"
     path-scurry: "npm:^4.1.6"
-  checksum: 10/7e9c3358c21de0b0a6f5f0fa07c9ca490e7a89072000f58e8b3f8634378e5118cc4d91869aa24af2f81a53c7875109c8be40df7931cccebc49a488d143ef375f
+  checksum: 10/c600282edf2f641935c925a75e9afa8c70f5ea9d4807b880ed8b0bc2eb307ac0c10e7bca0250ee250211a91e7a5342922470ccd4005eb3f7cec687a609093d7c
   languageName: node
   linkType: hard
 
@@ -2053,7 +2064,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^11.0.10, minimatch@npm:^11.0.27":
+"minimatch@npm:*, minimatch@npm:^11.0.28":
+  version: 11.0.28
+  resolution: "minimatch@npm:11.0.28"
+  dependencies:
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.13"
+    brace-expansion: "npm:^5.1.6"
+  checksum: 10/7d2b5e9f5ff43020265adb6cfb3b5411cf908b689993db29686b842210074289026eb708ab851071b742514f7d64d6317e142c4a69320ccd6aa1b8eb6a021474
+  languageName: node
+  linkType: hard
+
+"minimatch@npm:11.0.27, minimatch@npm:^11.0.10":
   version: 11.0.27
   resolution: "minimatch@npm:11.0.27"
   dependencies:
